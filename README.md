@@ -39,6 +39,8 @@ PRs welcome – see **Contributing**.
 - **jq Playground** — Try jq in the browser. https://play.jqlang.org/
 - **YAML Lint** — Validate YAML quickly. https://www.yamllint.com/
 - **RegExr** — Learn, build & test RegEx with cheatsheets. https://regexr.com/
+- **Tooltable Developer Tools** — Client-side JSON formatter/validator, regex tester, JWT decoder, and diff tools running locally with zero uploads. https://tooltable.info/category/developer
+
 
 ## Format / Minify / Unminify
 
