@@ -32,6 +32,7 @@ PRs welcome – see **Contributing**.
 - **Webhook.site** — Instant unique URL to inspect incoming requests. https://webhook.site/
 - **RestNinja** — Simple online REST client/playground. https://restninja.io/
 - **curlconverter.com** — Turn cURL into Python/JS/Go/etc. https://curlconverter.com/
+- **Agent Valley Webhook Tester** — One-click webhook URL; watch requests arrive live, readable only with your key. https://agentvalley.dev/webhook-tester
 
 ## JSON / YAML / REGEX
 
