@@ -72,6 +72,7 @@ PRs welcome – see **Contributing**.
 ## Cron Expression Helpers
 
 - **crontab.guru** — Quick editor & next-run preview. https://crontab.guru/
+- **FreeWebApp Crontab Generator** — Build and explain cron expressions in the browser, no sign-up. https://freewebapp.pages.dev/crontab-generator
 
 ---
 
