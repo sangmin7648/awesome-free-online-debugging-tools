@@ -68,6 +68,7 @@ PRs welcome – see **Contributing**.
 - **Security Headers** — Scan & grade HTTP security headers. https://securityheaders.com/
 - **DNSChecker** — DNS propagation checks. https://dnschecker.org/
 - **PageSpeed Insights** — Performance audits & Core Web Vitals. https://pagespeed.web.dev/
+- **DNS Leak Test** — Checks which DNS resolvers answer your queries, and whether any fall outside your VPN tunnel. https://onlinepcdoctor.com/dns-leak-test/
 
 ## Cron Expression Helpers
 
