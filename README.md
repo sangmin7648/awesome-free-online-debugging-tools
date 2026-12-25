@@ -39,6 +39,7 @@ PRs welcome – see **Contributing**.
 - **jq Playground** — Try jq in the browser. https://play.jqlang.org/
 - **YAML Lint** — Validate YAML quickly. https://www.yamllint.com/
 - **RegExr** — Learn, build & test RegEx with cheatsheets. https://regexr.com/
+- **FreeEverydayTools Regex Tester** — Test a regular expression against sample text in the browser. https://tools.tekhash.com/tools/regex-tester/
 
 ## Format / Minify / Unminify
 
